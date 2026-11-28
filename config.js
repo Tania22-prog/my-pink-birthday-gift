@@ -1,105 +1,95 @@
-// DigiMemo Configuration
-// Edit this file to customize the content, styles, music, and layout of your interactive story!
-
+ // DigiMemo Configuration
 const websiteData = {
-  // Global Web App Settings
-  title: "I'm Really Sorry... 🥺",
-  subtitle: "A little message from my heart",
-  songUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3", // Replace with a cute background music MP3 url
+  title: "Happy Birthday, My Love! 🎂💗",
+  subtitle: "A little birthday surprise made with all my love 🎀",
+
+  songUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
   musicAutoplay: false,
-  
-  // Theme styling (Soft apologies pastel theme: lavender & blush pink)
-  primaryColor: "#a29bfe", // Soft lavender
-  secondaryColor: "#ff85a2", // Soft blush pink
-  accentColor: "#ff7675", // Soft red
-  
-  // Choose default global character theme: "bunny", "bear", "kitten", "panda", "hamster"
-  characterTheme: "panda", 
 
-  // Card background styling (can use glassmorphism gradients)
-  cardGradient: "linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(240, 240, 255, 0.85))",
+  // Pink romantic scrapbook theme
+  primaryColor: "#FFB6C1",
+  secondaryColor: "#FF85A2",
+  accentColor: "#FF5C8A",
+  characterTheme: "bunny",
 
-  // Website flow pages
-  // Each page will be rendered dynamically inside the story container.
-  // Available expressions: "happy", "sad", "excited", "shy", "crying", "hugging", "blushing"
-  // Types: "story" (standard message), "letter" (interactive envelope), "photos" (scrapbook), "question" (runaway NO button)
+  cardGradient: "linear-gradient(135deg, rgba(255,235,243,0.95), rgba(255,255,255,0.95))",
+
   pages: [
     {
       type: "story",
-      character: "panda",
-      expression: "sad",
-      bubbleText: "Hi... 🥺",
-      message: "I am writing this because... I wanted to say I am really, really sorry for what happened.",
-      buttonText: "What's this? 🥺"
+      character: "bunny",
+      expression: "excited",
+      bubbleText: "Hiiii, Birthday Star! 🎀",
+      message: "Someone very special is celebrating today! And I have prepared a little surprise just for you. Are you ready? 💗",
+      buttonText: "Open your surprise! 🎁"
     },
     {
       type: "story",
-      character: "panda",
-      expression: "crying",
-      bubbleText: "I feel so bad... 😭",
-      message: "I never ever meant to hurt your feelings. You are the most important person to me, and seeing you upset breaks my heart.",
-      buttonText: "Go on... ❤️"
-    },
-    {
-      type: "letter",
-      character: "panda",
-      expression: "shy",
-      bubbleText: "For you ✉️",
-      message: "Please open this small envelope. I put my whole heart into writing this for you.",
-      envelopeLabel: "Tap to read my apology 💖",
-      letterContent: "To my favorite person,\n\nI want to sincerely apologize for my mistakes. Sometimes I act silly or speak without thinking, but please know that I cherish you more than anything in this world.\n\nI value our bond so much, and I promise to be more thoughtful, patient, and understanding going forward. Thank you for always being so wonderful to me.\n\nCan we make up? 🥺💕",
-      buttonText: "One more thing... 🌟"
+      character: "bunny",
+      expression: "blushing",
+      bubbleText: "It's YOUR special day! 🥰",
+      message: "Happy Birthday to the most wonderful person in my life! I wish I could be beside you right now, holding your hand and making you smile. You deserve all the happiness in the world! ❤️",
+      buttonText: "Our beautiful memories 📸"
     },
     {
       type: "photos",
-      character: "panda",
+      character: "bunny",
       expression: "hugging",
-      bubbleText: "Our happy days 📸",
-      message: "Looking at these beautiful memories of us always reminds me of how much your smile means to me.",
+      bubbleText: "Our little world 💕",
+      message: "Every picture tells a story, but my favourite story will always be the one where I found you.",
       photos: [
         {
           url: "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=800",
-          caption: "Holding hands 💕"
+          caption: "My favourite person 💗"
         },
         {
           url: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=800",
-          caption: "Laughing together 😊"
+          caption: "Beautiful memories 🥰"
         },
         {
           url: "https://images.unsplash.com/photo-1507504038482-7621c51871fe?q=80&w=800",
-          caption: "Our sweet adventures ✈️"
+          caption: "Our little adventures ✨"
         }
       ],
-      buttonText: "Finally... 🥺"
+      buttonText: "A letter for you 💌"
+    },
+    {
+      type: "letter",
+      character: "bunny",
+      expression: "shy",
+      bubbleText: "Something from my heart 💌",
+      message: "I have written something special just for you. Open this little envelope!",
+      envelopeLabel: "Open your birthday letter 💗",
+      letterContent: "To my favourite person, ❤️\n\nHAPPY BIRTHDAY, MY LOVE! 🎂\n\nToday is all about celebrating YOU. I wish you endless happiness, good health, success and beautiful moments.\n\nThank you for every smile, every laugh and every precious memory we share. You make my world more beautiful just by being in it.\n\nNo matter how many birthdays pass, I hope I get to celebrate many more of yours by your side.\n\nYou deserve all the happiness in this world.\n\nI LOVE YOU SO MUCH! 💗\n\nForever yours,\nYour favourite person 🎀",
+      buttonText: "One last surprise! 🎉"
     },
     {
       type: "question",
-      character: "panda",
-      expression: "shy",
-      bubbleText: "Do you forgive me? 🥺",
-      message: "Please say yes... I really want to see you smile again!",
-      yesButtonText: "Yes, I forgive you! 🥰",
-      noButtonText: "No! 😤",
-      noRunawayCount: 6, // Number of times the NO button runs away before becoming clickable
+      character: "bunny",
+      expression: "blushing",
+      bubbleText: "One little question... 🥺",
+      message: "Will you promise to make many more beautiful memories with me?",
+      yesButtonText: "YES, ALWAYS! 💗",
+      noButtonText: "Let me think 🙈",
+      noRunawayCount: 6,
       noRunawayDialogues: [
-        "Wait, please? 🥺",
-        "I promise to buy you ice cream! 🍦",
-        "Pretty please with a cherry on top? 🍒",
-        "Don't be mad at me... 😭",
-        "I'll clean your room! 🧹",
-        "Okay, last chance! 🥺"
+        "Please say yes! 🥺",
+        "Think about our memories! 💕",
+        "I'll bring you chocolates! 🍫",
+        "Pretty please! 🎀",
+        "One more hug? 🐰",
+        "I know you want to say yes! ❤️"
       ],
-      noClickSadResponse: "Fine, you clicked No... But I'm still going to keep trying to make it up to you! 🥺❤️"
+      noClickSadResponse: "I'll keep making you smile anyway! 💗"
     }
   ],
 
-  // Final Celebration/Ending Screen
   ending: {
-    character: "panda",
+    character: "bunny",
     expression: "excited",
-    bubbleText: "Yay! 🎉❤️",
-    message: "Thank you for forgiving me! You've made me the happiest panda in the universe. I promise to cherish you every single day. Let's go grab some ice cream! 🍦💕",
-    replayButtonText: "Replay ❤️",
-    screenshotButtonText: "Save Memo 📸"
+    bubbleText: "HAPPY BIRTHDAY, MY LOVE! 🎂",
+    message: "May your life always be filled with love, laughter and endless happiness. Thank you for being my favourite person. Here's to many more birthdays and beautiful memories together! I LOVE YOU! 💗🎀",
+    replayButtonText: "Relive our memories 💕",
+    screenshotButtonText: "Save our memory 📸"
   }
 };
